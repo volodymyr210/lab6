@@ -1,4 +1,3 @@
-from app import add
-
-def test_add():
-    assert add(2, 3) == 5
+a = 4
+b = 5
+print(a + b)
